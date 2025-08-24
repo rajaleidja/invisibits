@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>InvisiBits</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>InvisiBits Steganography</h1>
+    <form id="stego-form">
+        <div class="form-group">
+            <label>
+                <input type="radio" name="mode" value="encode" checked> encode
+            </label>
+            <label>
+                <input type="radio" name="mode" value="decode"> decode
+            </label>
+        </div>
+        
+        <div class="form-group">
+            <label>img:</label>
+            <input type="file" id="image" accept="image/jpeg,image/png" required>
+        </div>
+        
+        <div class="form-group" id="message-group">
+            <label>msg:</label>
+            <textarea id="message" rows="4" required></textarea>
+        </div>
+        
+        <div class="form-group" id="password-group">
+            <label>password (optional):</label>
+            <input type="password" id="password">
+        </div>
+        
+        <button type="submit">submit</button>
+    </form>
+    
+    <div id="output"></div>
+    <button id="download-message" style="display: none;">Download Message</button>
+    
+    <script src="script.js"></script>
+</body>
+</html>
